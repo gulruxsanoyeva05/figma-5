@@ -1,0 +1,630 @@
+.body{
+    width: 1440px;
+    height: 1035px;
+    background: linear-gradient(180deg, rgba(255, 244, 242, 0.4) 0%, #FFF0EE 100%);
+    margin: auto;
+}
+.header{
+    width: 1168px;
+    height: 100px;
+    background-color: white;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+.rasm{
+    width: 139px;
+    height: 38px;
+    margin-left: 20px;
+}
+.yozuv{
+    display: flex;
+    flex-wrap: wrap; 
+    margin-left: 300px;
+    gap: 50px;
+}
+.soz{
+    color: orange;
+}
+.soz1{
+    font-size: 16px;
+    color: #00000080;
+}
+.tugma{
+    display: flex;
+    flex-wrap: wrap; 
+    width: 145px;
+    height: 40px;
+    background: #FE5E44;
+    border-radius:5px ;
+    color: white;
+    margin-left: 150px;
+    border: none;
+}
+.gap{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.rasm1{
+    margin-top: 8px;
+    margin-left: 5px;
+}
+.sarlavha{
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 30px;
+    margin: auto;
+    width: 1168px;
+    height: 720px;
+}
+.content{
+    width: 501px;
+    height: 720px;
+}
+.soz2{
+    font-size: 48px;
+    color: #0E144A;
+}
+.soz3{
+    font-size: 18px;
+   color: #6F6F6F;
+}
+.tugma1{
+    width: 366px;
+    height: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; 
+}
+.learn{
+    width: 177px;
+    height: 50px;
+    border-radius: 5px;
+    background: #FE5E44;
+}
+.play{
+    width: 174px;
+    height: 50px;
+    border-radius: 5px;
+    background: #FE5E441A;
+    border: 1px solid #FE5E4433
+}
+.star{
+   margin-left: 20px;
+}
+.container {
+    display: flex;
+    position: relative;
+    width: 510px;
+    height: 440px;
+}
+.finish{
+    margin-top: 50px;
+    position: absolute;
+    width: 439px;
+    height: 253px;
+    background-color: white;
+    border-radius: 6px;
+    display: flex;
+    flex-wrap: wrap; 
+     box-shadow: 0px 30px 60px 0px #FE5E441A;
+}
+.orqafon{
+    position: absolute;
+    background-color: white;
+    width: 427px;
+    height: 231px;
+    margin-top: 60px;
+     margin-left: 40px;
+     box-shadow: 0px 30px 60px 0px #FE5E441A;
+}
+.orqafon2{
+    position:relative;
+    background-color: white;
+    width: 375px;
+    height: 203px;
+    margin-top: 70px;
+    margin-left: 120px;
+    box-shadow: 0px 30px 60px 0px #FE5E441A;
+}
+.rasm2{
+    width: 55px;
+    height: 55px;
+    margin-top: 30px;
+}
+.rasm22{
+    width: 50px;
+    height: 50px;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+.content2{
+    width: 570px;
+    height: 645px;
+    background-image: url(./images/Rectangle\ 16.png);
+}
+.tel{
+    width: 477px;
+    height: 608px;
+    margin: auto;
+   background-image: url(./images/Rectangle\ 16\ \(2\).png);
+}
+.rasm3{
+    margin-top: 50px;
+   margin-left: 190px;
+}
+.soz4{
+    margin-left: 80px;
+    font-size: 20px;
+    color: #F77456;
+}
+.soz44{
+    font-size: 8px;
+    color: #FFFFFF99;
+}
+.soz404{
+    font-size: 8px;
+    color: #FFFFFF99;
+    margin-left: 20px;
+}
+.soz444{
+    font-size: 8px;
+    color: #FFFFFF;
+}
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 20px;
+    width: 289px;
+    margin-left: 70px;
+    font-size: 8px;
+}
+.rutin1{
+    display: flex;
+    flex-wrap: wrap;
+    width: 289px;
+    height: 62px;
+    background: #262B58;
+    margin-left: 90px;
+    border-radius: 3px;
+}
+.belanja{
+    display: flex;
+    flex-wrap: wrap;
+    width: 433px;
+    height: 99px;
+    border-radius: 3px;
+    background: #262B58;
+    margin-left: 30px;
+}
+.bahasa{
+    display: flex;
+    flex-wrap: wrap;
+    width: 421px;
+    height: 119px;
+    border-radius: 3px;
+    background: #262B58;
+   margin-left: 5px;
+}
+.soz4444{
+    font-size: 12px;
+    color: white;
+   padding-left: 30px;
+  padding-top: 10px;
+}
+.soz440{
+    font-size: 8px;
+    color: #FFFFFF99;
+    margin-left: 30px;
+}
+
+.agus{
+    font-size: 12px;
+    color: #FE5E44;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+.heart{
+    width: 15px;
+    height: 15px;
+    background: #46CB18;
+    border-radius: 200px;
+   margin-left: 70px;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.body2{
+    width: 1168px;
+    height: 550px;
+    margin: 50px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+.content3{
+    width: 369px;
+    height: 436px;
+    margin-left: 30px;
+}
+.yozuv2{
+    font-size: 38px;
+    color: #0E144A;
+}
+.yozuv22{
+    font-size: 18px;
+    color: #0E144A99;
+}
+.yozuv222{
+    font-size: 12px;
+    color: #0E144A99;
+}
+.raqam{
+    width: 325px;
+    height: 52px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 42px;
+    margin: 80px 0px 0px 0px;
+}
+.content22{
+    width: 700px;
+    height: 506px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.kichik{
+    width: 700px;
+    height: 239px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+.kichik2{
+    width: 250px;
+    height: 150px;
+    padding: 20px;
+    background: #FE5E440D;
+    
+}
+.responsive{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; 
+}
+.body3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: auto;
+    width: 1168px;
+    height: 839px;
+}
+.content33{
+    background: linear-gradient(180deg, #FFBFB5 55.44%, #FF735C 104.78%);
+   width: 540px;
+   height: 679px;
+   border-radius: 30px;
+}
+.telefon{
+    width: 297px;
+    height: 557px;
+    border-radius: 10px;
+    background: #0E144A;
+    margin: 50px auto;
+}
+.menu1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 20px;
+    width: 289px;
+   
+    font-size: 8px;
+}
+.sozz4{
+    margin-left: 25px;
+    font-size: 20px;
+    color: #F77456;
+}
+.rasm30{
+    margin-left: 120px;
+    margin-top: 20px;
+}
+.rasmm1{
+    width: 15px;
+    height: 15px;
+    background: #46CB18;
+    border-radius: 200px;
+    margin-left: 50px;
+    margin-top: 10px;
+    padding: 10px;
+}
+.rasmm2{
+    width: 15px;
+    height: 15px;
+    background: #CB7918;
+    border-radius: 200px;
+    margin-left: 50px;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.rasmm3{
+    width: 15px;
+    height: 15px;
+    background: #6C1AD6;
+    border-radius: 200px;
+    margin-left: 20px;
+    margin-top: 10px;
+    padding: 10px;
+}
+.rasmm4{
+    width: 15px;
+    height: 15px;
+    background: #EE3699;
+    border-radius: 200px;
+    margin-left: 100px;
+    margin-top: 10px;
+    padding: 10px;
+}
+.rasmm5{
+    width: 15px;
+    height: 15px;
+    background: #6C1AD6;
+    border-radius: 200px;
+    margin-left:100px;
+    margin-top: 10px;
+    padding: 10px;
+}
+.rasmm6{
+    width: 15px;
+    height: 15px;
+    background: #72797F;
+    border-radius: 200px;
+    margin-left: 60px;
+    margin-top: 10px;
+  padding: 10px;
+}
+.yozuvlar{
+    width: 569px;
+    height: 624px;
+}
+.kalo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 569px;
+    height: 141px;
+}
+.kalo1{
+    margin-top: 30px;
+    width: 269px;
+    height: 141px;
+}
+.yozuv3{
+    font-size: 18px;
+    color: #0E144A;
+}
+.yozuv33{
+    font-size: 16px;
+    color: #0E144A99;
+}
+.rasm33{
+    width: 35px;
+    height: 35px;
+}
+.rutin{
+    display: flex;
+    flex-wrap: wrap;
+    width: 269px;
+    height: 54px;
+    background: #262B58;
+    margin-left: 10px;
+    border-radius: 3px;
+    margin-top: 10px;
+}
+.sarlavha1{
+    font-size: 38px;
+    color: #0E144A;
+}
+.sarlavha2{
+    font-size: 18px;
+    color: #0E144A99;
+}
+.text{
+
+     text-align: center;
+}
+.body4{
+    width: 1167px;
+    height: 689px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: auto;
+}
+.free{
+    width: 300px;
+    height: 570px;
+    padding: 30px;
+    box-shadow: 0px 15px 30px 0px #0C0E2B0D;
+}
+.rindu{
+    font-size: 14px;
+    color: #FE5E44;
+}
+.free2{
+    font-size: 38px;    
+    color: #0C0E2B;
+    font-weight: bold;
+}
+.akser{
+    font-size: 18px;
+    color: #0C0E2B99;
+}
+.image{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; 
+}
+.image2{
+    width: 20px;
+    height: 20px;
+    margin-top: 15px;
+}
+.tugma2{
+    width: 269px;
+    height: 50px;
+    border-radius: 5px;
+    background: #FE5E44;
+    border: 2px solid white;
+}
+.rp{
+   width: 300px;
+   height: 620px;
+   padding: 30px;
+   box-shadow: 0px 15px 30px 0px #0C0E2B0D;
+}
+.rp2{
+    width: 300px;
+    height: 665px;
+    padding: 30px;
+    box-shadow: 0px 15px 30px 0px #0C0E2B0D;
+}
+.harap{
+    font-size: 16px;
+    font-weight: 700px;
+    margin-top: 15px;
+    margin-left: 300px;
+}
+.harga{
+    font-size: 16px;
+    font-weight: 400px;
+    color: #0E144A99;
+    text-align: center;
+}
+.body5{
+    width: 1441px;
+    height: 900px;
+    background: #FE5E441A;
+    margin: 200px auto;
+}
+.container2{
+    width: 1169px;
+    height: 666px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  margin: auto;
+}
+.sanusi{
+width: 369px;
+height: 562px;
+}
+.sanusi2{
+    width: 309px;
+    height: 200px;
+    border-radius: 6px;
+    box-shadow: 0px 15px 30px 0px #0C0E2B0D;
+    background: #FFFFFF;
+    padding: 30px;
+    margin-top: 20px;
+}
+.terima{
+    font-size: 16px;
+    color: #0E144A;
+}
+.sulivan{
+    font-size: 16px;
+    color: #000000;
+}
+.dosen{
+    font-size: 12px;
+    color: #0E144A99;
+}
+.wahyu{
+    width: 369px ;
+    height: 614px;
+}
+.wahyu2{
+    width: 309px;
+    height: 180px;
+    border-radius: 6px;
+    box-shadow: 0px 15px 30px 0px #0C0E2B0D;
+    background: #FFFFFF;
+    padding: 30px;
+    margin-top: 20px;
+}
+.ibu{
+    width: 369px;
+    height: 666px;
+}
+.jumadi{
+    width: 309px;
+    height: 250px;
+    border-radius: 6px;
+    box-shadow: 0px 15px 30px 0px #0C0E2B0D;
+    background: #FFFFFF;
+    padding: 30px;
+    margin-top: 20px;
+}
+.ibu{
+    width: 369px;
+    height: 666px;
+}
+.ibu2{
+    width: 310px;
+    height: 209px;
+    border-radius: 6px;
+    background-color: white;
+}
+.cucuna2{
+    width: 310px;
+    height: 250px;
+    border-radius: 6px;
+    background-color: white;
+}
+.sarlavha3{
+    width: 761px;
+    height: 222px;
+ margin-left: 250px;
+}
+.down{
+    font-size: 38px;
+    text-align: center;
+}
+.please{
+    color: #0E144A99;
+    font-size: 18px;
+    text-align: center;
+}
+.rasm23{
+    margin-left: 220px;
+}
+.finish2{
+    width: 1240px;
+    display: flex;
+    flex-wrap: wrap;
+   margin-left: 150px;
+   margin-top: 100px;
+}
+.zeiplan{
+    width: 432px;
+    height: 242px;
+}
+.zeiplan2{
+font-size: 18px;
+font-weight: bold;
+color: #000000;
+}
+.sebuah{
+    font-size: 16px;
+    color: #0E144A99;
+}
+.seitman{
+    width: 239px;
+    height: 212px;
+}
